@@ -433,7 +433,7 @@ else:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourorg/Smart_Air_Guardian.git
+git clone https://github.com/aminul01-g/Smart_Air_Guardian.git
 cd Smart_Air_Guardian
 ```
 
